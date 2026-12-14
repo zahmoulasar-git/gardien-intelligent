@@ -1,0 +1,9 @@
+# Sur le Raspberry Pi, installer d'abord PyTorch en version CPU :
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# (installer.sh le fait automatiquement)
+ultralytics
+ncnn
+opencv-python>=4.8
+numpy
+flask
+requests

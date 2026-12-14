@@ -1,0 +1,12 @@
+# Donnees personnelles : NE JAMAIS publier
+visages/
+captures/
+*.db
+# Environnement et fichiers generes
+.venv/
+__pycache__/
+# Modeles (telecharges par installer.sh)
+*.onnx
+*.pt
+yolov8n_ncnn_model/
+*.zip
